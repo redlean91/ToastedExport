@@ -1,0 +1,25 @@
+# Visual Studio cache
+.vs/
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+
+# User-specific files
+*.user
+*.VC.db
+*.opendb
+
+# Intermediate build files
+*.obj
+*.pch
+*.idb
+*.ipch
+*.ilk
+*.exp
+*.lib
+
+# Logs
+*.log
