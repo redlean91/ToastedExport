@@ -1,7 +1,8 @@
 # ToastedExport
 
 Idea originally from [FinishedToastNotifi.auf](https://booth.pm/ja/items/4908047), made another version open source.
-  
+
+<img width="435" height="172" alt="image" src="https://github.com/user-attachments/assets/31265bfb-d855-4e58-9012-da8d35c86bb5" />
 
 ## Disclamer!
 
