@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ToastedExport/ToastedExport.vcxproj" Id="3ada3e02-59ad-499b-89b9-c577899f2ab5" />
+</Solution>
